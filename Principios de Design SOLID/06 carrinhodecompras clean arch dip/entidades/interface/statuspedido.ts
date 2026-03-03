@@ -1,0 +1,1 @@
+type StatusPedido = 'aberto' | 'fechado'
